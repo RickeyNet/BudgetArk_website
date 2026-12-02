@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bBRWKdxdn63XmTXdT67EGaRn9g2IpHZcFz4LOHTHxq8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src https://open.er-api.com; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
-  <meta name="description" content="Every BudgetArk release and what changed in it, from v1.0.0 to v1.11.2: new features, fixes, and improvements to the free, private, offline-first budgeting app.">
+  <meta name="description" content="Every BudgetArk release and what changed in it, from v1.0.0 to v1.11.3: new features, fixes, and improvements to the free, private, offline-first budgeting app.">
   <title>Release Notes - BudgetArk</title>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="BudgetArk">
   <meta property="og:url" content="https://budgetark.app/release-notes.html">
   <meta property="og:title" content="Release Notes - BudgetArk">
-  <meta property="og:description" content="Every BudgetArk release and what changed in it, from v1.0.0 to v1.11.2: new features, fixes, and improvements to the free, private, offline-first budgeting app.">
+  <meta property="og:description" content="Every BudgetArk release and what changed in it, from v1.0.0 to v1.11.3: new features, fixes, and improvements to the free, private, offline-first budgeting app.">
   <meta property="og:image" content="https://budgetark.app/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@budgetark">
   <meta name="twitter:title" content="Release Notes - BudgetArk">
-  <meta name="twitter:description" content="Every BudgetArk release and what changed in it, from v1.0.0 to v1.11.2: new features, fixes, and improvements to the free, private, offline-first budgeting app.">
+  <meta name="twitter:description" content="Every BudgetArk release and what changed in it, from v1.0.0 to v1.11.3: new features, fixes, and improvements to the free, private, offline-first budgeting app.">
   <meta name="twitter:image" content="https://budgetark.app/assets/og-image.jpg">
   <script type="application/ld+json">
   {
@@ -34,8 +34,8 @@
         "@id": "https://budgetark.app/release-notes.html",
         "name": "BudgetArk Release Notes",
         "url": "https://budgetark.app/release-notes.html",
-        "description": "Every BudgetArk release and what changed in it, from v1.0.0 to v1.11.2: new features, fixes, and improvements to the free, private, offline-first budgeting app.",
-        "dateModified": "2026-11-10",
+        "description": "Every BudgetArk release and what changed in it, from v1.0.0 to v1.11.3: new features, fixes, and improvements to the free, private, offline-first budgeting app.",
+        "dateModified": "2026-12-01",
         "publisher": {
           "@id": "https://budgetark.app/#org"
         }
@@ -119,13 +119,25 @@
       <div class="container">
         <p class="eyebrow">SHIP'S MANIFEST</p>
         <h1>Release Notes</h1>
-        <p class="page-hero-sub">Every change in every version, newest first - the same notes the app shows under Profile → Release Notes. The latest is v1.11.2, released November 10, 2026. For the story behind the bigger releases, see <a href="news.html">News</a>.</p>
-        <nav class="news-index" aria-label="Jump to a version"><a href="#v1-11-2">v1.11.2</a> <a href="#v1-11-1">v1.11.1</a> <a href="#v1-11-0">v1.11.0</a> <a href="#v1-10-4">v1.10.4</a> <a href="#v1-10-3">v1.10.3</a> <a href="#v1-10-2">v1.10.2</a> <a href="#v1-10-1">v1.10.1</a> <a href="#v1-10-0">v1.10.0</a> <a href="#v1-9-3">v1.9.3</a> <a href="#v1-9-2">v1.9.2</a> <a href="#v1-9-1">v1.9.1</a> <a href="#v1-9-0">v1.9.0</a> <a href="#v1-8-3">v1.8.3</a> <a href="#v1-8-2">v1.8.2</a> <a href="#v1-8-1">v1.8.1</a> <a href="#v1-8-0">v1.8.0</a> <a href="#v1-7-5">v1.7.5</a> <a href="#v1-7-4">v1.7.4</a> <a href="#v1-7-3">v1.7.3</a> <a href="#v1-7-2">v1.7.2</a> <a href="#v1-7-1">v1.7.1</a> <a href="#v1-7-0">v1.7.0</a> <a href="#v1-6-5">v1.6.5</a> <a href="#v1-6-4">v1.6.4</a> <a href="#v1-6-3">v1.6.3</a> <a href="#v1-6-2">v1.6.2</a> <a href="#v1-6-1">v1.6.1</a> <a href="#v1-6-0">v1.6.0</a> <a href="#v1-5-0">v1.5.0</a> <a href="#v1-4-16">v1.4.16</a> <a href="#v1-4-15">v1.4.15</a> <a href="#v1-4-14">v1.4.14</a> <a href="#v1-4-13">v1.4.13</a> <a href="#v1-4-12">v1.4.12</a> <a href="#v1-4-11">v1.4.11</a> <a href="#v1-4-10">v1.4.10</a> <a href="#v1-4-9">v1.4.9</a> <a href="#v1-4-8">v1.4.8</a> <a href="#v1-4-7">v1.4.7</a> <a href="#v1-4-6">v1.4.6</a> <a href="#v1-4-5">v1.4.5</a> <a href="#v1-4-4">v1.4.4</a> <a href="#v1-4-3">v1.4.3</a> <a href="#v1-4-2">v1.4.2</a> <a href="#v1-4-1">v1.4.1</a> <a href="#v1-4-0">v1.4.0</a> <a href="#v1-3-4">v1.3.4</a> <a href="#v1-3-3">v1.3.3</a> <a href="#v1-2-2">v1.2.2</a> <a href="#v1-2-1">v1.2.1</a> <a href="#v1-2-0">v1.2.0</a> <a href="#v1-1-0">v1.1.0</a> <a href="#v1-0-6">v1.0.6</a> <a href="#v1-0-5">v1.0.5</a> <a href="#v1-0-4">v1.0.4</a> <a href="#v1-0-3">v1.0.3</a> <a href="#v1-0-2">v1.0.2</a> <a href="#v1-0-1">v1.0.1</a> <a href="#v1-0-0">v1.0.0</a></nav>
+        <p class="page-hero-sub">Every change in every version, newest first - the same notes the app shows under Profile → Release Notes. The latest is v1.11.3, released December 1, 2026. For the story behind the bigger releases, see <a href="news.html">News</a>.</p>
+        <nav class="news-index" aria-label="Jump to a version"><a href="#v1-11-3">v1.11.3</a> <a href="#v1-11-2">v1.11.2</a> <a href="#v1-11-1">v1.11.1</a> <a href="#v1-11-0">v1.11.0</a> <a href="#v1-10-4">v1.10.4</a> <a href="#v1-10-3">v1.10.3</a> <a href="#v1-10-2">v1.10.2</a> <a href="#v1-10-1">v1.10.1</a> <a href="#v1-10-0">v1.10.0</a> <a href="#v1-9-3">v1.9.3</a> <a href="#v1-9-2">v1.9.2</a> <a href="#v1-9-1">v1.9.1</a> <a href="#v1-9-0">v1.9.0</a> <a href="#v1-8-3">v1.8.3</a> <a href="#v1-8-2">v1.8.2</a> <a href="#v1-8-1">v1.8.1</a> <a href="#v1-8-0">v1.8.0</a> <a href="#v1-7-5">v1.7.5</a> <a href="#v1-7-4">v1.7.4</a> <a href="#v1-7-3">v1.7.3</a> <a href="#v1-7-2">v1.7.2</a> <a href="#v1-7-1">v1.7.1</a> <a href="#v1-7-0">v1.7.0</a> <a href="#v1-6-5">v1.6.5</a> <a href="#v1-6-4">v1.6.4</a> <a href="#v1-6-3">v1.6.3</a> <a href="#v1-6-2">v1.6.2</a> <a href="#v1-6-1">v1.6.1</a> <a href="#v1-6-0">v1.6.0</a> <a href="#v1-5-0">v1.5.0</a> <a href="#v1-4-16">v1.4.16</a> <a href="#v1-4-15">v1.4.15</a> <a href="#v1-4-14">v1.4.14</a> <a href="#v1-4-13">v1.4.13</a> <a href="#v1-4-12">v1.4.12</a> <a href="#v1-4-11">v1.4.11</a> <a href="#v1-4-10">v1.4.10</a> <a href="#v1-4-9">v1.4.9</a> <a href="#v1-4-8">v1.4.8</a> <a href="#v1-4-7">v1.4.7</a> <a href="#v1-4-6">v1.4.6</a> <a href="#v1-4-5">v1.4.5</a> <a href="#v1-4-4">v1.4.4</a> <a href="#v1-4-3">v1.4.3</a> <a href="#v1-4-2">v1.4.2</a> <a href="#v1-4-1">v1.4.1</a> <a href="#v1-4-0">v1.4.0</a> <a href="#v1-3-4">v1.3.4</a> <a href="#v1-3-3">v1.3.3</a> <a href="#v1-2-2">v1.2.2</a> <a href="#v1-2-1">v1.2.1</a> <a href="#v1-2-0">v1.2.0</a> <a href="#v1-1-0">v1.1.0</a> <a href="#v1-0-6">v1.0.6</a> <a href="#v1-0-5">v1.0.5</a> <a href="#v1-0-4">v1.0.4</a> <a href="#v1-0-3">v1.0.3</a> <a href="#v1-0-2">v1.0.2</a> <a href="#v1-0-1">v1.0.1</a> <a href="#v1-0-0">v1.0.0</a></nav>
       </div>
     </section>
 
     <section class="section">
       <div class="container news-list">
+
+        <article class="news-card release" id="v1-11-3">
+          <div class="news-meta">
+            <time datetime="2026-12-01">December 1, 2026</time>
+            <span class="news-tag">v1.11.3</span>
+          </div>
+          <h2>Steady Start</h2>
+          <ul class="release-list">
+            <li><strong>A fresh install no longer freezes when an update arrives during the welcome tour.</strong> Right after onboarding, the app checked for updates straight away, and an Update Ready message popping up while the tour moved between tabs could lock the screen. The app now waits until you finish or skip the tour before it checks for updates or shows the Update Ready, What's New or new-feature messages. If you leave the tour partway, they wait until you next return to the app.</li>
+            <li>If something goes wrong while a screen is drawing, BudgetArk shows a "Something went wrong" screen instead of closing. Tap Try Again to reload, or Restart App if it keeps happening. Your data is never changed by a crash.</li>
+          </ul>
+        </article>
 
         <article class="news-card release" id="v1-11-2">
           <div class="news-meta">
@@ -134,6 +146,7 @@
           </div>
           <h2>Nothing Fails Quietly</h2>
           <ul class="release-list">
+            <li><strong>Debt payments are no longer counted twice.</strong> If you said yes to "did you make this payment?" and later filed the same payment from your bank in the Review Inbox, the debt could be paid down twice whenever the bank amount didn't match the minimum exactly. Now the bank's amount replaces the one you confirmed, and the inbox tells you it did. The reminder also stops asking about a payment you already made a few days early, at the end of the previous month. If a debt's balance already looks too low, open its payment history on the Debts tab and delete the extra payment - the balance goes back up by that amount.</li>
             <li><strong>Refunds are no longer counted as income.</strong> When money comes back for something you returned, tick 'This is a refund' on the deposit in the Review Inbox and pick the category the purchase was in. It lowers that category's spending for the month and stays out of your income. Refunds you already filed as income can be fixed the same way: open the entry and tick the box. If you have an 'always' rule for a store, money coming back from that store is filed as a refund for you.</li>
             <li><strong>Paychecks update your income line instead of adding new ones.</strong> When you file a bank deposit as someone's paycheck, the Budget tab used to add a second income row under the bank's long description next to the one you set up. Now that person's income stays one tidy line under the name you gave it, showing what has been deposited so far plus the estimate for the paychecks still to come, with how many are in. Tap the line to see each deposit by date and to edit the monthly estimate. The totals are the same as before - only the list is cleaner.</li>
             <li><strong>Payments you receive can be assigned to a business.</strong> A deposit in the Review Inbox now has the same Business picker an expense does, and so does income you add by hand. Tick 'always' and future payments from that client are tagged for you. The business report shows each business's income next to its expenses with the net, and its CSV export includes the income rows.</li>
