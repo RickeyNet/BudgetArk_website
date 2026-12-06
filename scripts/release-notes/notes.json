@@ -1,6 +1,34 @@
 {
   "releases": [
     {
+      "version": "1.12.0",
+      "title": "Enhanced Awareness",
+      "releasedAt": "2026-12-05",
+      "highlights": [
+        "New: Card insights on the Debts tab, for every credit card. Each card gets a plain verdict on whether it is paying off, and the dashboard adds up what your cards have given back, what they cost in fees and interest, and what you can still use right now. It is stored encrypted on your phone and goes nowhere else unless you share it with your partner.",
+        "Interest, added up for you. See what each card has charged in interest this month, this year and in total. It is read from your bank sync when the card is connected, or you can type it in from a statement, and BudgetArk warns you when a minimum payment does not even cover the interest.",
+        "Premium card benefits. Choose a card's type in its own edit sheet: BudgetArk suggests it from the card's name, you can search more than forty premium cards, and a card that is not listed can be set up by typing in its fee and benefits. Credits are spotted as they post during your bank sync, perks like a free hotel night can be given the value they have to you, and a credit that has never been spotted on your card is shown as not seen yet instead of missed.",
+        "A warning before the annual fee. About two months before a premium card's fee posts, a banner on the Debts tab shows what the card has given back so you can keep, downgrade or close it in time. If notifications are on you also get a reminder, with no card name or amount on your lock screen. For many cards it also names the lower-fee cards in the same family you could ask to switch to. Card insights also lists card payments due in the next week.",
+        "Dates that cost money, on any credit card. Add the day a 0% intro rate ends or a welcome bonus deadline in the card's edit sheet. The card's tile counts down, Card insights shows the monthly payment that clears the balance in time and how much bonus spending is left (counted from your bank sync, or typed in), and a banner on the Debts tab warns you ahead of the date.",
+        "The Review Inbox knows your card's lines. An annual fee, a benefit credit and an interest charge are each named, a benefit credit is treated as money back and not income, and fees and interest go to two new categories, Card Fees and Interest. If a benefit credit is missed or labelled wrongly, say so once in the inbox and that card remembers. Nothing is hidden or approved for you.",
+        "Each card on the Debts tab shows its type and a slim bar of credits still to use, or its interest for the year. Card insights are included in your backups.",
+        "Choose what partner sync shares. Under Partner Sync, tap the options button to find What syncs: tick or untick Debts, Budget, Savings goals, Accounts and net worth, and Card insights. An unticked group is neither sent nor taken in. Card insights now syncs with your partner too, so you both see the same card types, benefit history, interest and offers. Each phone keeps its own bank links.",
+        "Your history stays yours. Deleting a card from the Debts tab keeps its insights unless you tick the box to delete them too, and you can delete them later from Card insights. Changing a card's type warns you first and keeps a line showing what the old card gave back. The Year view in Insights now shows what your cards cost and returned."
+      ]
+    },
+    {
+      "version": "1.11.4",
+      "title": "Inside Every Category",
+      "releasedAt": "2026-12-05",
+      "highlights": [
+        "Your year in review now lives inside Insights on the Budget tab. Tap Insights and switch between Month and Year at the top - the yearly report is no longer a separate card on the Bridge tab. Year shows debt paid, money set aside, net worth change, savings rate, cash flow, months under budget and your spending by month, for any year you have data for.",
+        "The Year view shows what each category is made of. Tap any spending category to see its total split into recurring and one-time spending, then grouped by name - so Tech shows each subscription and each store on its own line with how much it came to and how many times. Tap a name to see every entry behind it, and tap an entry to edit it. Every category is listed now, not only the top five, each with its share of your spending and its monthly average. The Share summary button still shares totals only.",
+        "See when a category's money went, and how it compares with last year. Each category screen in the Year view now opens with twelve bars, one per month. Tap a month to focus on it - the totals, the recurring and one-time split and the list of names all follow - and tap it again for the whole year. Under the total, a line tells you how much more or less you spent than in the same months of the previous year, and the category list shows the same change as a small arrow.",
+        "Insights moves more smoothly. The Month and Year switch slides, pages glide in and back instead of snapping, bars grow into place, and the category screens are cleaner, with a single back link at the top. If your phone is set to reduce motion, the animations are skipped.",
+        "Search tells you what something cost you this year. Search for a name like a subscription or a store on the Budget or Debts tab and, above the matching entries, you now see how much you spent on it this year and how many times. A monthly bill is counted once for every month it has applied so far, and money you received is totalled on its own line."
+      ]
+    },
+    {
       "version": "1.11.3",
       "title": "Steady Start",
       "releasedAt": "2026-12-01",
