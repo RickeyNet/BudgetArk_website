@@ -36,9 +36,9 @@
         "image": "https://budgetark.app/assets/arklogo.png",
         "description": "Free, offline-first personal finance app for debt payoff, monthly budgeting, net worth tracking, and investment projections. No subscription, no account, no tracking - your data stays encrypted on your device.",
         "applicationCategory": "FinanceApplication",
-        "operatingSystem": "iOS, Android",
+        "operatingSystem": "iOS, Android, Windows, Linux",
         "downloadUrl": "https://apps.apple.com/us/app/budgetark/id6760246006",
-        "softwareVersion": "1.11.2",
+        "softwareVersion": "1.12.0",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5", "bestRating": "5", "ratingCount": "3" },
         "author": { "@type": "Person", "name": "Rickey Cornett" },
@@ -132,6 +132,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. BudgetArk is on Google Play as well as the App Store - the same app on both, free, with the same encrypted on-device storage, the same six languages, and no account or subscription. The Android closed test has ended; if you were a tester, the production release reaches your phone as a normal update."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a desktop version of BudgetArk?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Since v1.12.0 BudgetArk runs on Windows 10 and 11 and on Linux (a .deb for Ubuntu and Debian, a .pacman for Arch, and an AppImage for any other distribution). It is free, needs no account, and keeps your data encrypted on that computer with the key in the operating system's own keystore. Download it from the BudgetArk GitHub releases page. It does not update itself, so install a newer download when one comes out. There is no Mac version yet."
             }
           }
         ]
@@ -673,6 +681,10 @@
             <summary>Is BudgetArk on Android?</summary>
             <p>Yes. BudgetArk is <a href="https://play.google.com/store/apps/details?id=com.budgetark.app" target="_blank" rel="noopener">on Google Play</a> as well as the App Store - the same app on both, free, with the same encrypted on-device storage, the same six languages, and no account or subscription. The Android closed test has ended; if you were a tester, the production release reaches your phone as a normal update. See the <a href="news.html#android-launch-2026-10-15">launch post</a> for details.</p>
           </details>
+          <details>
+            <summary>Is there a desktop version of BudgetArk?</summary>
+            <p>Yes. Since v1.12.0 BudgetArk runs on Windows 10 and 11 and on Linux (a .deb for Ubuntu and Debian, a .pacman for Arch, and an AppImage for any other distribution). It is free, needs no account, and keeps your data encrypted on that computer with the key in the operating system's own keystore. <a href="https://github.com/RickeyNet/BudgetArk/releases/latest" target="_blank" rel="noopener">Download it from GitHub</a>. It does not update itself, so install a newer download when one comes out. There is no Mac version yet. See the <a href="news.html#desktop-launch-2026-12-07">desktop post</a> for details.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -681,7 +693,7 @@
     <section class="cta section" id="download">
       <div class="container cta-inner">
         <h2>Ready to come aboard?</h2>
-        <p>BudgetArk is available now on iOS and Android - free, no account, no subscription.</p>
+        <p>BudgetArk is available now on iOS, Android, Windows, and Linux - free, no account, no subscription.</p>
         <div class="store-buttons">
           <a href="https://apps.apple.com/us/app/budgetark/id6760246006" class="store-btn" target="_blank" rel="noopener">
             <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.365 12.77c-.02-2.19 1.79-3.24 1.87-3.29-1.02-1.49-2.6-1.7-3.17-1.72-1.35-.14-2.63.79-3.32.79-.68 0-1.74-.77-2.86-.75-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.25 2.74 2.2 1.1-.04 1.52-.71 2.85-.71 1.32 0 1.7.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.36-3.53zM14.18 6.32c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.55 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.57-1.23z"/></svg></span>
@@ -690,6 +702,10 @@
           <a href="https://play.google.com/store/apps/details?id=com.budgetark.app" class="store-btn" target="_blank" rel="noopener">
             <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5v17c0 .5.55.8.95.53l12.6-8.5a.62.62 0 0 0 0-1.06L4.95 2.97A.62.62 0 0 0 4 3.5z"/></svg></span>
             <span class="store-text"><small>Get it on</small>Google Play</span>
+          </a>
+          <a href="https://github.com/RickeyNet/BudgetArk/releases/latest" class="store-btn" target="_blank" rel="noopener">
+            <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h15A1.5 1.5 0 0 1 21 4.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 14.5v-10zM5 5v9h14V5H5zm3 13h8a1 1 0 1 1 0 2H8a1 1 0 1 1 0-2z"/></svg></span>
+            <span class="store-text"><small>Download for</small>Windows &amp; Linux</span>
           </a>
         </div>
         <div class="proof">
