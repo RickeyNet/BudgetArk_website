@@ -202,15 +202,15 @@
     </nav>
   </header>
 
-  <main id="main">
+  <main id="main" class="nw">
 
     <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <img src="assets/arklogo-220.webp" alt="BudgetArk - hand-drawn ark with sunburst" class="hero-logo" width="110" height="110" fetchpriority="high">
+    <section class="nw-hero">
+      <div class="container nw-hero-inner">
+        <div class="nw-hero-text">
+          <a class="nw-pill" href="news.html#desktop-launch-2026-12-07"><span class="nw-pill-tag">New</span> Now on Windows and Linux</a>
           <h1>Build your ark.<br>Weather any <span class="highlight">storm</span>.</h1>
-          <p class="hero-sub">
+          <p class="nw-lede">
             BudgetArk is a free, offline-first personal finance app for debt payoff,
             monthly budgeting, net worth, and planning ahead. Connect your bank on your
             own terms or never go online at all - no subscription, no BudgetArk server,
@@ -220,127 +220,150 @@
             <a href="#download" class="btn btn-primary">Get BudgetArk</a>
             <a href="#features" class="btn btn-ghost">Explore Features</a>
           </div>
-          <ul class="hero-badges">
-            <li>🔒 Offline-first &amp; private</li>
-            <li>⛵ Free forever</li>
-            <li>🚫 No subscription</li>
-            <li>🎨 Sixteen themes</li>
+          <ul class="nw-chips">
+            <li>Offline-first &amp; private</li>
+            <li>Free forever</li>
+            <li>No subscription</li>
+            <li>Sixteen themes</li>
           </ul>
+          <p class="nw-platforms">iOS · Android · Windows · Linux</p>
         </div>
-        <div class="hero-visual">
-          <div class="phone-frame mock" role="img" aria-label="BudgetArk Budget screen showing monthly stats, a safe-to-spend figure, a debt due reminder, the bill calendar, and category spending with pace marks">
-            <div class="mock-screen">
-              <div class="mock-app">BUDGETARK</div>
-              <div class="mock-h1">Budget</div>
-              <div class="mock-month">‹ &nbsp;August 2026&nbsp; ›</div>
-              <div class="mock-stats">
-                <div><small>Income</small><strong>$3,400</strong></div>
-                <div><small>Spent</small><strong class="warn">$1,860</strong></div>
-                <div><small>Safe to spend</small><strong class="good">$1,540</strong></div>
-              </div>
-              <div class="mock-banner">⚓ Car loan due in 3 days - $250 minimum</div>
-              <div class="mock-chip">📥 3 bank transactions to review · 📅 next bill Aug 12</div>
-              <div class="mock-card">
-                <div class="mock-card-title">Spending</div>
-                <div class="mock-row"><span>🛒 Groceries</span><span>$412 / $600</span></div>
-                <div class="mock-bar"><div class="mock-fill" style="width: 69%"></div></div>
-                <div class="mock-row"><span>🏠 Rent</span><span>$1,200 / $1,200</span></div>
-                <div class="mock-bar"><div class="mock-fill full" style="width: 100%"></div></div>
-                <div class="mock-row"><span>💡 Electric · 🧾 actual</span><span>$96 / est. $110</span></div>
-                <div class="mock-bar"><div class="mock-fill" style="width: 87%"></div></div>
-                <div class="mock-row"><span>⛵ Emergency Fund</span><span>$3,150 / $5,000</span></div>
-                <div class="mock-bar"><div class="mock-fill goal" style="width: 63%"></div></div>
-              </div>
-              <div class="mock-tabs">
-                <span>⚓<small>Debts</small></span>
-                <span class="on">💰<small>Budget</small></span>
-                <span>🧭<small>Bridge</small></span>
-                <span>🗺️<small>Charts</small></span>
-                <span>👤<small>Profile</small></span>
-              </div>
-            </div>
-          </div>
+        <div class="nw-hero-visual">
+          <svg class="nw-sunburst" viewBox="0 0 560 560" aria-hidden="true"><circle cx="280" cy="280" r="190" fill="none" stroke-width="170" stroke-dasharray="3 46.74"/></svg>
+          <img class="nw-phone" src="assets/screen-budget.webp" alt="BudgetArk Budget screen" width="600" height="1304" fetchpriority="high">
+          <img class="nw-phone nw-phone-low" src="assets/screen-bridge.webp" alt="BudgetArk The Bridge screen showing net worth" width="600" height="1304">
         </div>
       </div>
     </section>
 
+    <!-- At a glance -->
+    <section class="nw-proof nw-band" aria-label="BudgetArk at a glance">
+      <ul class="container nw-proof-list">
+        <li><span class="nw-proof-num">$0</span><span class="nw-proof-label">free, no subscription, ever</span></li>
+        <li><span class="nw-proof-num">0 servers</span><span class="nw-proof-label">no BudgetArk server holds your data - ever</span></li>
+        <li><span class="nw-proof-num">0 sign-ups</span><span class="nw-proof-label">no email, no account, no tracking</span></li>
+      </ul>
+    </section>
+
     <!-- Features -->
-    <section class="features section" id="features">
+    <section class="nw-section" id="features">
       <div class="container">
-        <p class="eyebrow">WHAT'S ON BOARD</p>
-        <h2 class="section-title">Everything you need for the voyage</h2>
-        <p class="section-sub">Debt payoff, budgeting, bank syncing, net worth, and planning for the future - all in one vessel.</p>
-        <ul class="feature-grid">
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">⚓</div>
-            <h3>Debt Tracker</h3>
-            <p>Crush every debt with Snowball, Avalanche, or your own payoff order. Due-date reminders, a Debt-Free Countdown built from your real payment pace, a keep-alive watch so a quiet credit card never gets closed on you, and cards that mirror their connected bank account so the balance updates after every sync.</p>
+        <div class="nw-head">
+          <div>
+            <p class="eyebrow nw-eyebrow">WHAT'S ON BOARD</p>
+            <h2 class="nw-title">Everything you need for the voyage</h2>
+          </div>
+          <p class="nw-intro">Debt payoff, budgeting, bank syncing, net worth, and planning for the future - all in one vessel.</p>
+        </div>
+        <ul class="nw-tiles">
+          <li class="nw-tile nw-card nw-tile-wide">
+            <div class="nw-tile-text">
+              <h3>Monthly Budget</h3>
+              <p>Income, expenses, and category limits with spending-pace marks that turn amber when you're ahead of the month. A bill calendar shows what's due and paid, and a safe-to-spend number replaces guesswork.</p>
+            </div>
+            <div class="nw-mini nw-mini-budget" aria-hidden="true">
+              <div class="nw-safe">
+                <span class="nw-safe-label">Safe to spend</span>
+                <span class="nw-safe-num">$1,540</span>
+              </div>
+              <div class="nw-bars">
+                <div class="nw-bar-row"><span>Groceries</span><span>$412 / $600</span></div>
+                <div class="nw-bar"><div class="nw-bar-fill" style="width: 69%"></div></div>
+                <div class="nw-bar-row"><span>Rent</span><span>$1,200 / $1,200</span></div>
+                <div class="nw-bar"><div class="nw-bar-fill is-full" style="width: 100%"></div></div>
+                <div class="nw-bar-row"><span>Emergency Fund</span><span>$3,150 / $5,000</span></div>
+                <div class="nw-bar"><div class="nw-bar-fill is-goal" style="width: 63%"></div></div>
+              </div>
+            </div>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">💰</div>
-            <h3>Monthly Budget</h3>
-            <p>Income, expenses, and category limits with spending-pace marks that turn amber when you're ahead of the month. Set every limit on one screen, file entries on the day they happened, and let bills settle themselves when the real charge arrives - a bill calendar shows what's due and paid, and a safe-to-spend number replaces guesswork.</p>
+          <li class="nw-tile nw-card nw-tile-narrow">
+            <div class="nw-tile-text">
+              <h3>Debt Tracker</h3>
+              <p>Crush every debt with Snowball, Avalanche, or your own payoff order. Due-date reminders and a Debt-Free Countdown built from your real payment pace.</p>
+            </div>
+            <div class="nw-mini" aria-hidden="true">
+              <div class="nw-pills"><span class="nw-pill-opt is-on">Snowball</span><span class="nw-pill-opt">Avalanche</span><span class="nw-pill-opt">Your own order</span></div>
+              <div class="nw-reminder">Car loan due in 3 days · $250 minimum</div>
+            </div>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🏦</div>
-            <h3>Bank Connections</h3>
-            <p>Bring your own SimpleFIN or Teller credentials and let transactions import themselves into any account, checking to 401k - or import a CSV statement from any bank to bring in your history. Nothing enters your budget until you approve it in the Review Inbox, which learns your rules, groups charges by vendor for one-tap approval, files card payments against your debts, flags unusual charges, and spots subscriptions with no bill on file. No aggregator, no server in between.</p>
+          <li class="nw-tile nw-card nw-tile-narrow">
+            <div class="nw-tile-text">
+              <h3>Bank Connections</h3>
+              <p>Bring your own SimpleFIN or Teller credentials, or import a CSV statement from any bank. Nothing enters your budget until you approve it in the Review Inbox.</p>
+            </div>
+            <div class="nw-mini" aria-hidden="true">
+              <div class="nw-link"><span class="nw-node">Your phone</span><span class="nw-wire"></span><span class="nw-node">Your bank's provider</span></div>
+            </div>
+            <p class="nw-note">Direct over HTTPS. No aggregator, no server in between.</p>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🧭</div>
-            <h3>The Bridge</h3>
-            <p>Your net worth dashboard: accounts, history, rise/drop tracking over a day, week, month, or quarter, and a "This month" card with your spending pace and latest entries. Add live stock and crypto holdings (opt-in), link your emergency fund to real savings accounts, see what each account earns at its APY, and run Purchase Plans that add up - snowball-style ordering, one monthly amount across every plan, with a projection chart of them all in the Charts tab.</p>
+          <li class="nw-tile nw-card nw-tile-wide nw-tile-row">
+            <div class="nw-tile-text">
+              <h3>The Bridge</h3>
+              <p>Your net worth dashboard: accounts, history, and rise/drop tracking over a day, week, month, or quarter. Add live stock and crypto holdings (opt-in) and run Purchase Plans.</p>
+            </div>
+            <div class="nw-mini" aria-hidden="true">
+              <svg class="nw-chart" viewBox="0 0 280 96">
+                <path class="nw-chart-grid" d="M0 95.5h280M0 64h280M0 32h280"/>
+                <path class="nw-chart-line" d="M6 80 L44 73 L82 77 L120 58 L158 61 L196 39 L234 33 L272 12"/>
+                <circle class="nw-chart-dot" cx="272" cy="12" r="5"/>
+              </svg>
+              <div class="nw-pills"><span class="nw-pill-opt">7D</span><span class="nw-pill-opt is-on">30D</span><span class="nw-pill-opt">All</span></div>
+            </div>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">📈</div>
+          <li class="nw-tile nw-tile-small">
+            <svg class="nw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v15h16"/><path d="M8 14l3-3 3 2 5-6"/></svg>
             <h3>Charts &amp; Calculators</h3>
-            <p>Compound interest projections that compare a lump sum with monthly contributions, loan and mortgage amortization, refinance break-even, a US take-home pay estimator that never phones home, currency exchange, "What if I stopped spending on…", a Plan-a-Purchase tool with cost per use and save-vs-finance, and a Subscription Detective. <a href="calculators.html">Try them all in your browser.</a></p>
+            <p>Compound interest, loan and mortgage amortization, refinance break-even, US take-home pay, currency exchange, and more. <a href="calculators.html">Try them all in your browser.</a></p>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🛶</div>
+          <li class="nw-tile nw-tile-small">
+            <svg class="nw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15h18l-2.5 4.5h-13z"/><path d="M12 15V4"/><path d="M12 5l6 7h-6"/></svg>
             <h3>Build Your Ark</h3>
-            <p>A milestone journey for your finances: lay the keel, patch the hull, stock the galley. Quick-start budget templates get you moving, and your ark takes shape as your money does.</p>
+            <p>A milestone journey for your finances: lay the keel, patch the hull, stock the galley. Quick-start budget templates get you moving.</p>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🎓</div>
+          <li class="nw-tile nw-tile-small">
+            <svg class="nw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5c-2-1.3-4.7-1.7-8-1.5v13c3.3-.2 6 .2 8 1.5 2-1.3 4.7-1.7 8-1.5V5c-3.3-.2-6 .2-8 1.5z"/><path d="M12 6.5v13"/></svg>
             <h3>Captain's Course</h3>
-            <p>All 24 lessons across five chapters - from good vs. bad debt to index funds, insurance, and estate basics - plus a Ship's Log of achievements with live progress rings to earn along the way. <a href="course.html">Read the course here</a>.</p>
+            <p>All 24 lessons across five chapters, from good vs. bad debt to index funds, insurance, and estate basics. <a href="course.html">Read the course here.</a></p>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🧾</div>
+          <li class="nw-tile nw-tile-small">
+            <svg class="nw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
             <h3>Receipts, Business &amp; People</h3>
-            <p>Snap encrypted receipt photos onto any entry, tag expenses to a business for a tax-time report and CSV, mark paychecks W-2 or 1099, and split spending across the people in your household - then Settle Up shows who owes what each month.</p>
+            <p>Encrypted receipt photos on any entry, a tax-time business report and CSV, and Settle Up to show who owes what each month.</p>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🤝</div>
+          <li class="nw-tile nw-tile-small">
+            <svg class="nw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9a8 8 0 0 1 14-3l2 2"/><path d="M20 4v4h-4"/><path d="M20 15a8 8 0 0 1-14 3l-2-2"/><path d="M4 20v-4h4"/></svg>
             <h3>Partner Sync</h3>
-            <p>Budget together. Pair with your partner's device and sync encrypted, directly over your own Wi-Fi - no server in the middle. Mark an entry Private and it stays on your phone only.</p>
+            <p>Pair with your partner's device and sync encrypted, directly over your own Wi-Fi. Mark an entry Private and it stays on your phone only.</p>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🔐</div>
+          <li class="nw-tile nw-tile-small">
+            <svg class="nw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
             <h3>App Lock &amp; Privacy</h3>
-            <p>Everything is stored encrypted on your device. Add a PIN gate on launch, block screenshots with Privacy Mode, and skip the sign-up entirely - no email, no account, no analytics.</p>
+            <p>Everything is stored encrypted on your device. Add a PIN gate on launch, block screenshots with Privacy Mode, and skip the sign-up entirely.</p>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">📤</div>
+          <li class="nw-tile nw-tile-small">
+            <svg class="nw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"/><path d="M8 8l4-4 4 4"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
             <h3>Backups &amp; Spreadsheets</h3>
-            <p>Scheduled local auto-backups, tamper-evident encrypted exports, and a full Excel workbook with live formulas, fitted columns, and collapsible months that round-trips back in. Your data is yours - take it anywhere.</p>
+            <p>Scheduled local auto-backups, tamper-evident encrypted exports, and a full Excel workbook with live formulas that round-trips back in.</p>
           </li>
-          <li class="feature-card">
-            <div class="feature-icon" aria-hidden="true">📱</div>
+          <li class="nw-tile nw-tile-small">
+            <svg class="nw-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
             <h3>Widget &amp; Search</h3>
-            <p>Log an expense in one tap from a home-screen Quick Entry widget on iOS and Android, and find anything - debts, payments, entries - with global search and advanced filters.</p>
+            <p>Log an expense in one tap from a home-screen Quick Entry widget on iOS and Android, and find anything with global search.</p>
           </li>
         </ul>
       </div>
     </section>
 
     <!-- Screenshots -->
-    <section class="shots section" id="screens">
+    <section class="nw-section nw-band" id="screens">
       <div class="container">
-        <p class="eyebrow">ON DECK</p>
-        <h2 class="section-title">The real thing</h2>
-        <p class="section-sub">Straight from the app - shown here in the Deep Space theme.</p>
+        <div class="nw-head">
+          <div>
+            <p class="eyebrow nw-eyebrow">ON DECK</p>
+            <h2 class="nw-title">The real thing</h2>
+          </div>
+          <p class="nw-intro">Straight from the app - shown here in the Deep Space theme.</p>
+        </div>
         <ul class="shots-grid">
           <li class="shot"><figure class="shot">
             <img src="assets/screen-debts.webp" alt="BudgetArk Debt Tracker screen" width="600" height="1304" loading="lazy" decoding="async">
@@ -363,16 +386,18 @@
     </section>
 
     <!-- Themes -->
-    <section class="themes section" id="themes">
-      <div class="container">
-        <p class="eyebrow">MAKE IT YOURS</p>
-        <h2 class="section-title">Sixteen themes. Your colors.</h2>
-        <p class="section-sub">
-          From warm parchment to the deep sea, a 1998 desktop to a high-contrast
-          lighthouse - pick the look that fits you, then mix it with Solid or Glass
-          design styles, ambient backgrounds, and three layout density presets.
-          <strong>Tap a theme below to try it on this page.</strong>
-        </p>
+    <section class="nw-section" id="themes">
+      <div class="container nw-split">
+        <div class="nw-split-side">
+          <p class="eyebrow nw-eyebrow">MAKE IT YOURS</p>
+          <h2 class="nw-title">Sixteen themes. Your colors.</h2>
+          <p class="nw-intro">
+            From warm parchment to the deep sea, a 1998 desktop to a high-contrast
+            lighthouse - pick the look that fits you, then mix it with Solid or Glass
+            design styles, ambient backgrounds, and three layout density presets.
+            <strong>Tap a theme to try it on this page.</strong>
+          </p>
+        </div>
         <div class="theme-grid">
 
           <button type="button" class="theme-card" data-theme="forest_gold" aria-pressed="false" style="--t-bg:#111410; --t-card:#1a1e18; --t-border:#3a4a2a; --t-accent:#d4a020; --t-text:#d4c8a0; --t-dim:#8a9a6a; --t-good:#5cb85c;">
@@ -604,129 +629,148 @@
     </section>
 
     <!-- Mission -->
-    <section class="mission section" id="mission">
-      <div class="container mission-inner">
-        <p class="eyebrow">OUR MISSION</p>
-        <h2 class="section-title">Why BudgetArk exists</h2>
-        <figure class="mission-quote">
-        <blockquote>
-          "I wanted to be proactive with my finances, get them under control and start
-          preparing for the future, without giving up my privacy or paying for another
-          subscription. I needed debt payoff, monthly budgeting, and a clear view of the
-          road ahead in one offline app that stays on your device and goes nowhere else.
-          I built BudgetArk to help you do the same, at no cost to you."
-        </blockquote>
-        <figcaption class="mission-cite">- Rickey Cornett, developer of BudgetArk</figcaption>
-        </figure>
-        <div class="mission-pillars">
-          <div class="pillar">
-            <span class="pillar-number">$0</span>
-            <span class="pillar-label">free, no subscription, ever</span>
-          </div>
-          <div class="pillar">
-            <span class="pillar-number">0 servers</span>
-            <span class="pillar-label">no BudgetArk server holds your data - ever</span>
-          </div>
-          <div class="pillar">
-            <span class="pillar-number">0 sign-ups</span>
-            <span class="pillar-label">no email, no account, no tracking</span>
-          </div>
+    <section class="nw-section nw-band" id="mission">
+      <div class="container nw-split">
+        <div class="nw-split-side">
+          <p class="eyebrow nw-eyebrow">OUR MISSION</p>
+          <h2 class="nw-title">Why BudgetArk exists</h2>
         </div>
+        <figure class="nw-quote">
+          <blockquote>
+            "I wanted to be proactive with my finances, get them under control and start
+            preparing for the future, without giving up my privacy or paying for another
+            subscription. I needed debt payoff, monthly budgeting, and a clear view of the
+            road ahead in one offline app that stays on your device and goes nowhere else.
+            I built BudgetArk to help you do the same, at no cost to you."
+          </blockquote>
+          <figcaption class="nw-cite">- Rickey Cornett, developer of BudgetArk</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="nw-section" id="reviews">
+      <div class="container">
+        <div class="nw-head">
+          <div>
+            <p class="eyebrow nw-eyebrow">WORD FROM THE CREW</p>
+            <h2 class="nw-title">What builders are saying</h2>
+          </div>
+          <p class="nw-rating"><span class="nw-stars" aria-hidden="true">★★★★★</span> 5.0 on the App Store</p>
+        </div>
+        <ul class="nw-reviews">
+          <li>
+            <figure class="nw-review nw-card">
+              <div class="nw-review-top"><span class="nw-stars" aria-hidden="true">★★★★★</span><span class="nw-review-src">App Store</span></div>
+              <blockquote>
+                <p>"From budgeting to debt management, BudgetArk is very user friendly and convenient. Most importantly, you don't have to purchase anything and it's made for what it was intended for without the hassle of ads. I highly recommend BudgetArk!"</p>
+              </blockquote>
+              <figcaption class="nw-cite"><a href="https://apps.apple.com/us/app/budgetark/id6760246006?see-all=reviews" target="_blank" rel="noopener">App Store review</a>, RMack24</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="nw-review nw-card">
+              <div class="nw-review-top"><span class="nw-stars" aria-hidden="true">★★★★★</span><span class="nw-review-src">App Store</span></div>
+              <blockquote>
+                <p>"This app is awesome and easy to use! Very clear and simple to navigate. Has helped me budget within just minutes!"</p>
+              </blockquote>
+              <figcaption class="nw-cite"><a href="https://apps.apple.com/us/app/budgetark/id6760246006?see-all=reviews" target="_blank" rel="noopener">App Store review</a>, Westonr6</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="nw-review nw-card">
+              <div class="nw-review-top"><span class="nw-review-src">GitHub</span></div>
+              <blockquote>
+                <p>"In my view, this is the most comprehensive and beautiful app I have seen for budgeting and accounting and I would love to use it to its fullest extent.</p>
+                <p>Thank you so much for this superb app. It's a hidden gem and thanks to ChatGPT that I could stumble upon this gem."</p>
+              </blockquote>
+              <figcaption class="nw-cite">a BudgetArk user, via <a href="https://github.com/RickeyNet/BudgetArk/issues" target="_blank" rel="noopener">GitHub</a></figcaption>
+            </figure>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="faq section" id="faq">
+    <section class="nw-section nw-band" id="faq">
       <div class="container">
-        <p class="eyebrow">QUESTIONS FROM THE DOCK</p>
-        <h2 class="section-title">Frequently asked</h2>
-        <div class="faq-list">
-          <details>
-            <summary>Is BudgetArk really free?</summary>
-            <p>Yes. There is no subscription, no paid tier, no ads, and no feature behind a paywall. An optional Tip Jar exists for people who want to say thanks, and it unlocks nothing because everything is already included. The <a href="calculators.html">calculators</a> are free on this site too, no app required.</p>
-          </details>
-          <details>
-            <summary>Does it work without an internet connection?</summary>
-            <p>Completely. BudgetArk is offline-first, and every core feature works with your phone in airplane mode. The optional online features - bank connections, live investment prices, currency rates, partner sync, and the Tip Jar - stay off until you turn them on, and each one explains exactly what it sends before it runs.</p>
-          </details>
-          <details>
-            <summary>How can it connect to my bank if there is no BudgetArk server?</summary>
-            <p>You bring your own SimpleFIN or Teller credentials, and your phone talks to that provider directly over HTTPS. BudgetArk runs no aggregator and never sits in between. Imported transactions wait in a Review Inbox on your device, and nothing enters your budget until you approve it.</p>
-          </details>
-          <details>
-            <summary>Where is my data stored?</summary>
-            <p>On your device only, encrypted with AES-256 and authenticated with HMAC-SHA256. The key lives in the iOS Keychain or Android Keystore and never leaves the phone. There is no account to create and no BudgetArk server that could hold a copy.</p>
-          </details>
-          <details>
-            <summary>Can I export my data?</summary>
-            <p>Yes, in several formats: encrypted JSON backups, a full Excel workbook with live formulas that imports back in, CSV exports for tax reports and amortization schedules, and an archive of your receipt photos. Scheduled local auto-backups run on the device too.</p>
-          </details>
-          <details>
-            <summary>Can I work with a financial advisor using BudgetArk?</summary>
-            <p>Yes, on your terms. There is no advisor portal or shared account - nothing leaves your phone unless you export it - but the exports are built for exactly this. Hand your advisor the Excel workbook, which lays out your budget, debts, accounts, and holdings with live formulas they can work in, or a CSV of the business report or a loan's amortization schedule. The Bridge gives them your net worth and its history at a glance, and the Debt Tracker shows every balance, rate, and payoff plan in one place. When the meeting is over, nothing is left on anyone's server.</p>
-          </details>
-          <details>
-            <summary>What is the Captain's Course?</summary>
-            <p>A built-in money course: 24 short lessons, a few minutes each, in five chapters that follow the Build Your Ark order - Setting Sail (budgeting basics), Patching the Hull (debt: good vs. bad debt, how interest works, snowball vs. avalanche, refinancing), Stocking the Galley (emergency funds, high-yield savings, sinking funds), Catching Wind (compounding, index funds, 401(k)s, IRAs and Roth, asset allocation), and Charting Far Waters (net worth, buy vs. rent, insurance, estate basics). It lives on the Charts tab, works offline, is free like everything else, and your progress earns Ship's Log badges and rides along in backups. It is general education from the app's developer, not personalised advice. You can also <a href="course.html">read every lesson on this site</a>.</p>
-          </details>
-          <details>
-            <summary>Can I budget together with a partner?</summary>
-            <p>Yes. Partner Sync pairs two phones directly over your own Wi-Fi with end-to-end encryption and no cloud relay. Mark any entry Private and it stays on your phone only.</p>
-          </details>
-          <details>
-            <summary>Is BudgetArk available in languages other than English?</summary>
-            <p>Yes. BudgetArk speaks English, German, Russian, Ukrainian, Swedish, and Norwegian across every screen. A Language setting in Profile → Settings can follow your phone or be set by hand, and each language is listed in the one the app is currently showing, with its own name underneath, so you can always find your way back. The Captain's Course lessons, the US-only tax tools, and exported spreadsheet sheet and column names stay in English. See the <a href="news.html#v1-11-0">v1.11.0 release post</a> for details.</p>
-          </details>
-          <details>
-            <summary>Is BudgetArk on Android?</summary>
-            <p>Yes. BudgetArk is <a href="https://play.google.com/store/apps/details?id=com.budgetark.app" target="_blank" rel="noopener">on Google Play</a> as well as the App Store - the same app on both, free, with the same encrypted on-device storage, the same six languages, and no account or subscription. The Android closed test has ended; if you were a tester, the production release reaches your phone as a normal update. See the <a href="news.html#android-launch-2026-10-15">launch post</a> for details.</p>
-          </details>
-          <details>
-            <summary>Is there a desktop version of BudgetArk?</summary>
-            <p>Yes. Since v1.12.0 BudgetArk runs on Windows 10 and 11 and on Linux (a .deb for Ubuntu and Debian, a .pacman for Arch, and an AppImage for any other distribution). It is free, needs no account, and keeps your data encrypted on that computer with the key in the operating system's own keystore. <a href="https://github.com/RickeyNet/BudgetArk/releases/latest" target="_blank" rel="noopener">Download it from GitHub</a>. It does not update itself, so install a newer download when one comes out. There is no Mac version yet. See the <a href="news.html#desktop-launch-2026-12-07">desktop post</a> for details.</p>
-          </details>
+        <p class="eyebrow nw-eyebrow">QUESTIONS FROM THE DOCK</p>
+        <h2 class="nw-title">Frequently asked</h2>
+        <div class="nw-faq-cols">
+          <div class="faq-list">
+            <details>
+              <summary>Is BudgetArk really free?</summary>
+              <p>Yes. There is no subscription, no paid tier, no ads, and no feature behind a paywall. An optional Tip Jar exists for people who want to say thanks, and it unlocks nothing because everything is already included. The <a href="calculators.html">calculators</a> are free on this site too, no app required.</p>
+            </details>
+            <details>
+              <summary>Does it work without an internet connection?</summary>
+              <p>Completely. BudgetArk is offline-first, and every core feature works with your phone in airplane mode. The optional online features - bank connections, live investment prices, currency rates, partner sync, and the Tip Jar - stay off until you turn them on, and each one explains exactly what it sends before it runs.</p>
+            </details>
+            <details>
+              <summary>How can it connect to my bank if there is no BudgetArk server?</summary>
+              <p>You bring your own SimpleFIN or Teller credentials, and your phone talks to that provider directly over HTTPS. BudgetArk runs no aggregator and never sits in between. Imported transactions wait in a Review Inbox on your device, and nothing enters your budget until you approve it.</p>
+            </details>
+            <details>
+              <summary>Where is my data stored?</summary>
+              <p>On your device only, encrypted with AES-256 and authenticated with HMAC-SHA256. The key lives in the iOS Keychain or Android Keystore and never leaves the phone. There is no account to create and no BudgetArk server that could hold a copy.</p>
+            </details>
+            <details>
+              <summary>Can I export my data?</summary>
+              <p>Yes, in several formats: encrypted JSON backups, a full Excel workbook with live formulas that imports back in, CSV exports for tax reports and amortization schedules, and an archive of your receipt photos. Scheduled local auto-backups run on the device too.</p>
+            </details>
+            <details>
+              <summary>Can I work with a financial advisor using BudgetArk?</summary>
+              <p>Yes, on your terms. There is no advisor portal or shared account - nothing leaves your phone unless you export it - but the exports are built for exactly this. Hand your advisor the Excel workbook, which lays out your budget, debts, accounts, and holdings with live formulas they can work in, or a CSV of the business report or a loan's amortization schedule. The Bridge gives them your net worth and its history at a glance, and the Debt Tracker shows every balance, rate, and payoff plan in one place. When the meeting is over, nothing is left on anyone's server.</p>
+            </details>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>What is the Captain's Course?</summary>
+              <p>A built-in money course: 24 short lessons, a few minutes each, in five chapters that follow the Build Your Ark order - Setting Sail (budgeting basics), Patching the Hull (debt: good vs. bad debt, how interest works, snowball vs. avalanche, refinancing), Stocking the Galley (emergency funds, high-yield savings, sinking funds), Catching Wind (compounding, index funds, 401(k)s, IRAs and Roth, asset allocation), and Charting Far Waters (net worth, buy vs. rent, insurance, estate basics). It lives on the Charts tab, works offline, is free like everything else, and your progress earns Ship's Log badges and rides along in backups. It is general education from the app's developer, not personalised advice. You can also <a href="course.html">read every lesson on this site</a>.</p>
+            </details>
+            <details>
+              <summary>Can I budget together with a partner?</summary>
+              <p>Yes. Partner Sync pairs two phones directly over your own Wi-Fi with end-to-end encryption and no cloud relay. Mark any entry Private and it stays on your phone only.</p>
+            </details>
+            <details>
+              <summary>Is BudgetArk available in languages other than English?</summary>
+              <p>Yes. BudgetArk speaks English, German, Russian, Ukrainian, Swedish, and Norwegian across every screen. A Language setting in Profile → Settings can follow your phone or be set by hand, and each language is listed in the one the app is currently showing, with its own name underneath, so you can always find your way back. The Captain's Course lessons, the US-only tax tools, and exported spreadsheet sheet and column names stay in English. See the <a href="news.html#v1-11-0">v1.11.0 release post</a> for details.</p>
+            </details>
+            <details>
+              <summary>Is BudgetArk on Android?</summary>
+              <p>Yes. BudgetArk is <a href="https://play.google.com/store/apps/details?id=com.budgetark.app" target="_blank" rel="noopener">on Google Play</a> as well as the App Store - the same app on both, free, with the same encrypted on-device storage, the same six languages, and no account or subscription. The Android closed test has ended; if you were a tester, the production release reaches your phone as a normal update. See the <a href="news.html#android-launch-2026-10-15">launch post</a> for details.</p>
+            </details>
+            <details>
+              <summary>Is there a desktop version of BudgetArk?</summary>
+              <p>Yes. Since v1.12.0 BudgetArk runs on Windows 10 and 11 and on Linux (a .deb for Ubuntu and Debian, a .pacman for Arch, and an AppImage for any other distribution). It is free, needs no account, and keeps your data encrypted on that computer with the key in the operating system's own keystore. <a href="https://github.com/RickeyNet/BudgetArk/releases/latest" target="_blank" rel="noopener">Download it from GitHub</a>. It does not update itself, so install a newer download when one comes out. There is no Mac version yet. See the <a href="news.html#desktop-launch-2026-12-07">desktop post</a> for details.</p>
+            </details>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Download CTA -->
-    <section class="cta section" id="download">
-      <div class="container cta-inner">
-        <h2>Ready to come aboard?</h2>
-        <p>BudgetArk is available now on iOS, Android, Windows, and Linux - free, no account, no subscription.</p>
-        <div class="store-buttons">
-          <a href="https://apps.apple.com/us/app/budgetark/id6760246006" class="store-btn" target="_blank" rel="noopener">
-            <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.365 12.77c-.02-2.19 1.79-3.24 1.87-3.29-1.02-1.49-2.6-1.7-3.17-1.72-1.35-.14-2.63.79-3.32.79-.68 0-1.74-.77-2.86-.75-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.25 2.74 2.2 1.1-.04 1.52-.71 2.85-.71 1.32 0 1.7.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.36-3.53zM14.18 6.32c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.55 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.57-1.23z"/></svg></span>
-            <span class="store-text"><small>Download on the</small>App Store</span>
-          </a>
-          <a href="https://play.google.com/store/apps/details?id=com.budgetark.app" class="store-btn" target="_blank" rel="noopener">
-            <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5v17c0 .5.55.8.95.53l12.6-8.5a.62.62 0 0 0 0-1.06L4.95 2.97A.62.62 0 0 0 4 3.5z"/></svg></span>
-            <span class="store-text"><small>Get it on</small>Google Play</span>
-          </a>
-          <a href="https://github.com/RickeyNet/BudgetArk/releases/latest" class="store-btn" target="_blank" rel="noopener">
-            <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h15A1.5 1.5 0 0 1 21 4.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 14.5v-10zM5 5v9h14V5H5zm3 13h8a1 1 0 1 1 0 2H8a1 1 0 1 1 0-2z"/></svg></span>
-            <span class="store-text"><small>Download for</small>Windows &amp; Linux</span>
-          </a>
+    <!-- Download -->
+    <section class="nw-section" id="download">
+      <div class="container">
+        <div class="nw-download nw-card">
+          <h2 class="nw-title">Ready to come aboard?</h2>
+          <p>BudgetArk is available now on iOS, Android, Windows, and Linux - free, no account, no subscription.</p>
+          <div class="store-buttons">
+            <a href="https://apps.apple.com/us/app/budgetark/id6760246006" class="store-btn" target="_blank" rel="noopener">
+              <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.365 12.77c-.02-2.19 1.79-3.24 1.87-3.29-1.02-1.49-2.6-1.7-3.17-1.72-1.35-.14-2.63.79-3.32.79-.68 0-1.74-.77-2.86-.75-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.25 2.74 2.2 1.1-.04 1.52-.71 2.85-.71 1.32 0 1.7.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.36-3.53zM14.18 6.32c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.55 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.57-1.23z"/></svg></span>
+              <span class="store-text"><small>Download on the</small>App Store</span>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.budgetark.app" class="store-btn" target="_blank" rel="noopener">
+              <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 3.5v17c0 .5.55.8.95.53l12.6-8.5a.62.62 0 0 0 0-1.06L4.95 2.97A.62.62 0 0 0 4 3.5z"/></svg></span>
+              <span class="store-text"><small>Get it on</small>Google Play</span>
+            </a>
+            <a href="https://github.com/RickeyNet/BudgetArk/releases/latest" class="store-btn" target="_blank" rel="noopener">
+              <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h15A1.5 1.5 0 0 1 21 4.5v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 14.5v-10zM5 5v9h14V5H5zm3 13h8a1 1 0 1 1 0 2H8a1 1 0 1 1 0-2z"/></svg></span>
+              <span class="store-text"><small>Download for</small>Windows &amp; Linux</span>
+            </a>
+          </div>
+          <p class="nw-support">Questions or a bug to report? Visit the <a href="support.html">support page</a>.</p>
         </div>
-        <div class="proof">
-          <p class="eyebrow proof-eyebrow">WORD FROM THE CREW</p>
-          <h3 class="proof-title">What sailors are saying</h3>
-          <p class="proof-rating"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on the App Store</p>
-          <blockquote class="proof-quote">
-            <p>"From budgeting to debt management, BudgetArk is very user friendly and convenient. Most importantly, you don't have to purchase anything and it's made for what it was intended for without the hassle of ads. I highly recommend BudgetArk!"</p>
-          </blockquote>
-          <p class="proof-cite">- <a href="https://apps.apple.com/us/app/budgetark/id6760246006?see-all=reviews" target="_blank" rel="noopener">App Store review</a>, RMack24</p>
-          <blockquote class="proof-quote">
-            <p>"This app is awesome and easy to use! Very clear and simple to navigate. Has helped me budget within just minutes!"</p>
-          </blockquote>
-          <p class="proof-cite">- <a href="https://apps.apple.com/us/app/budgetark/id6760246006?see-all=reviews" target="_blank" rel="noopener">App Store review</a>, Westonr6</p>
-          <blockquote class="proof-quote">
-            <p>"In my view, this is the most comprehensive and beautiful app I have seen for budgeting and accounting and I would love to use it to its fullest extent.</p>
-            <p>Thank you so much for this superb app. It's a hidden gem and thanks to ChatGPT that I could stumble upon this gem."</p>
-          </blockquote>
-          <p class="proof-cite">- a BudgetArk user, via <a href="https://github.com/RickeyNet/BudgetArk/issues" target="_blank" rel="noopener">GitHub</a></p>
-        </div>
-        <p class="cta-support">Questions or a bug to report? Visit the <a href="support.html">support page</a>.</p>
       </div>
     </section>
 

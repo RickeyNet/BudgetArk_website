@@ -5,7 +5,7 @@ Static marketing site for the BudgetArk budgeting app. No build tools, no depend
 ## Structure
 
 ```
-index.html      Home page (hero, features, about, download)
+index.html      Home page (hero, features, screenshots, themes, mission, reviews, FAQ, download)
 news.html       News & updates feed
 privacy.html    Privacy policy
 support.html    Support page (GitHub issues, email, in-app Send Feedback)
@@ -19,6 +19,7 @@ css/style.css   All styles
 js/main.js      Mobile nav toggle, theme switcher, ambient backdrops
 js/calculators.js  Calculator math (ported from the app's utils) and UI
 js/tax-data-2026.js  Generated from the app's tax tables - do not hand-edit
+scripts/check-home.js  Checks for the home page (run after editing it)
 ```
 
 ## Viewing locally
@@ -29,6 +30,34 @@ Just open `index.html` in a browser, or run a local server:
 python -m http.server 8000
 # then visit http://localhost:8000
 ```
+
+## Home page
+
+The home page's layout is the "Home page: Night Watch" block in `css/style.css`.
+Every selector in that block starts under `.nw` (the class on `<main>`), so it
+cannot change another page, and its colors come only from the theme variables,
+so every theme re-skins it. After any edit to `index.html` or that block, run:
+
+```
+node scripts/check-home.js            # markup, links, headings, CSS scope
+node scripts/check-home.js --render   # the same, plus browser checks in all 16 themes
+```
+
+`--render` needs Edge or Chrome installed. It checks page width at phone and
+desktop sizes (also with text set 25% larger), tap target sizes, text
+contrast (also as a browser without `color-mix()` draws the page, and for
+ambient themes against the lightest and darkest parts of the backdrop), the
+focus ring on every link and button, a Tab press through the whole page, the
+theme switcher, the page with scripts off, and that the other pages still
+look the same as the last commit. It also saves a screenshot of every theme and prints the folder.
+
+The home page's wording, links and counts (feature tiles, FAQ entries,
+reviews, store buttons) are compared with the last commit. A deliberate
+change, such as a new FAQ entry or a refreshed rating, therefore shows as a
+failure naming it until it is committed: if the failure names only what you
+meant to change, commit. An uncommitted edit to another page shows the same
+way in the `--render` run. Layout rules (class names, contrast, tap sizes) are
+fixed in the script itself.
 
 ## Adding a news post
 
@@ -56,7 +85,7 @@ so do not edit it by hand; anything you write outside them is left alone.
 Themes mirror the app's `src/theme/themes.ts` presets. To add one:
 
 1. `index.html` - copy a `<button class="theme-card" data-theme="...">` block into the theme grid and set the `--t-*` preview colors (bg, card, cardBorder, accent, text, textDim, success).
-2. `css/style.css` - add a `[data-theme="..."]` block mapping the preset's colors onto the site variables (`--parchment`, `--card`, `--border`, `--ink`, `--wood`, `--green`, `--gold`, ...). Ambient themes also set `--bg: transparent` and get an `.ambient` gradient + glass-card rule. Check text contrast (`--ink-soft`, `--wood`, `--gold` on `--parchment`; `--accent-text` on `--wood`; `--parchment` on `--green`) stays at or above 4.5:1 - the site palettes are allowed to drift slightly from the app's for that reason.
+2. `css/style.css` - add a `[data-theme="..."]` block mapping the preset's colors onto the site variables (`--parchment`, `--card`, `--border`, `--ink`, `--wood`, `--green`, `--gold`, ...). Ambient themes also set `--bg: transparent` and get an `.ambient` gradient + glass-card rule; add the new id to the home page's glass rule as well (the `html:is([data-theme="deep_space"], ...) .nw .nw-card` selector in the Night Watch block), or the home cards stay unblurred. Check text contrast (`--ink-soft`, `--wood`, `--gold` on `--parchment`; `--accent-text` on `--wood`; `--parchment` on `--green`) stays at or above 4.5:1 - the site palettes are allowed to drift slightly from the app's for that reason. Then add the new id to the `THEMES` list at the top of `scripts/check-home.js` and run `node scripts/check-home.js --render`, which checks the home page's text contrast in the new theme.
 3. `js/main.js` - only for ambient themes: add a backdrop SVG function and a branch in `renderAmbient()`.
 
 ## Calculators
@@ -135,7 +164,7 @@ markers), the `softwareVersion` in the home page schema, and a
 ## Rating, review, and share image
 
 The App Store rating in the home page schema (`aggregateRating`) and the "5.0 on
-the App Store" line in the download section are copied by hand. Refresh them
+the App Store" line in the reviews section are copied by hand. Refresh them
 now and then from
 `https://itunes.apple.com/lookup?id=6760246006&country=us` (`averageUserRating`,
 `userRatingCount`). Written reviews come from
