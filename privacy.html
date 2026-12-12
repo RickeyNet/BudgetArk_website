@@ -172,6 +172,18 @@
             <li>Imported transactions wait in a Review Inbox on your device; nothing enters your budget until you approve it (or you create an "always approve" rule you can change or delete at any time).</li>
             <li>Removing a connection deletes its credentials from your device. Entries you already approved stay in your budget.</li>
           </ul>
+          <p id="bank-providers">
+            SimpleFIN and Teller are bank-data services (aggregators) that run their own
+            servers. BudgetArk adds no server of its own, but the data from your bank does
+            pass through the provider you pick, and that provider's policy governs what it
+            keeps. In short, as each provider's own pages stated when this section was
+            written (December 2026) - read them for the current terms:
+          </p>
+          <ul>
+            <li><strong>SimpleFIN Bridge</strong> is operated by One Part Rain, LLC. It says your bank login is sent to its connection partner, MX, and that SimpleFIN itself does not store or have access to it and does not retain banking data. MX keeps your accounts and transactions for as long as the connection exists; SimpleFIN says they are removed from MX within two weeks of you deleting the connection or your SimpleFIN account. See the <a href="https://beta-bridge.simplefin.org/info/privacy" target="_blank" rel="noopener">SimpleFIN Bridge privacy policy</a> and <a href="https://beta-bridge.simplefin.org/info/security" target="_blank" rel="noopener">security policy</a>.</li>
+            <li><strong>Teller</strong> is operated by Teller, Inc. It says that when you connect an account it may collect the login details your bank requires, plus account information, balances, and transactions, that it shares them with the app you connected (here, only your own device) and its service providers, and that it does not sell your personal data. To have data deleted you contact Teller. See the <a href="https://teller.io/legal/user/privacy" target="_blank" rel="noopener">Teller end user privacy policy</a>.</li>
+            <li>To cut a provider off entirely, remove the connection in BudgetArk and also delete it in your SimpleFIN or Teller account.</li>
+          </ul>
 
           <h3>Live Holdings (investment prices)</h3>
           <ul>
@@ -255,7 +267,7 @@
                 <tr><th>Feature (opt-in)</th><th>Who is contacted</th><th>What is sent</th></tr>
               </thead>
               <tbody>
-                <tr><td>Bank Connections</td><td>SimpleFIN or Teller (your own account)</td><td>Your own credentials, directly from your device</td></tr>
+                <tr><td>Bank Connections</td><td>SimpleFIN or Teller (your own account; see <a href="#bank-providers">their policies</a>)</td><td>Your own credentials, directly from your device</td></tr>
                 <tr><td>Live Holdings</td><td>BudgetArk quote service (Cloudflare) → Twelve Data</td><td>Ticker symbols and a hashed random device id</td></tr>
                 <tr><td>Currency conversion</td><td>open.er-api.com</td><td>Nothing - a request for the public rate table</td></tr>
                 <tr><td>App updates</td><td>Expo (EAS Update)</td><td>App version, runtime version, platform</td></tr>

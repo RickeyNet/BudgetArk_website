@@ -278,7 +278,7 @@ const LARGE_CLASSES = [['nw-tile-wide'], ['nw-tile-narrow'], ['nw-tile-narrow'],
 const MINI_TEXT = [
   ['Safe to spend', '$1,540', 'Groceries', '$412 / $600', 'Rent', '$1,200 / $1,200', 'Emergency Fund', '$3,150 / $5,000'],
   ['Snowball', 'Avalanche', 'Your own order', 'Car loan due in 3 days · $250 minimum'],
-  ['Your phone', "Your bank's provider"],
+  ['Your phone', 'SimpleFIN or Teller'],
   ['7D', '30D', 'All'],
 ];
 
@@ -475,7 +475,7 @@ check('S6', 'features', (t, { W, HM }) => {
     for (const c of ['nw-safe-label', 'nw-safe-num', 'nw-wire']) if (!els(all, 'span', [c]).length) t.fail('no span.' + c);
     if (els(all, 'span', ['nw-node']).length !== 2) t.fail('want 2 span.nw-node');
     const note = els(all, 'p', ['nw-note'])[0];
-    if (!note) t.fail('no p.nw-note'); else t.pin('p.nw-note', text(note.inner), 'Direct over HTTPS. No aggregator, no server in between.');
+    if (!note) t.fail('no p.nw-note'); else t.pin('p.nw-note', text(note.inner), 'Direct over HTTPS to the provider you choose. No BudgetArk server in between.');
     const on = els(all, 'span', ['nw-pill-opt', 'is-on']).map((e) => text(e.inner));
     t.pin('the selected pills', on.join(' | '), 'Snowball | 30D');
     t.pin('the number of span.nw-pill-opt', els(all, 'span', ['nw-pill-opt']).length, 6);
